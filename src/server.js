@@ -11,7 +11,12 @@ async function startServer() {
 
     app.listen(PORT, () => {
       console.log(`sevidor http://localhost:${PORT}`);
-      console.log(`endPoint listar todo http://localhost:${PORT}/api/eventos`);
+      console.log(
+        `documentacion json de los endpoints  http://localhost:${PORT}/api-docs.json`,
+      );
+      console.log(
+        `documentacion con swagger http://localhost:${PORT}/api-docs`,
+      );
     });
   } catch (error) {
     console.error('No fue posible inicializar la base de datos');

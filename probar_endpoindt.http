@@ -1,7 +1,41 @@
+@baseUrl = http://localhost:3000
 
-### este es para consultar todos los resgistros de la tabla eventos
-Get http://localhost:3000/api/eventos 
+### Verificar que el servidor esté levantado
+GET {{baseUrl}}/
 
-### consulta si el servidor esta levantado 
+### Listar todos los eventos
+GET {{baseUrl}}/api/eventos
 
-Get http://localhost:3000
+### Obtener un evento por id
+GET {{baseUrl}}/api/eventos/2
+
+### Crear un evento
+POST {{baseUrl}}/api/eventos
+Content-Type: application/json
+
+{
+	"nombre": "Feria de Tecnologia",
+	"descripcion": "Evento de demostracion de proyectos",
+	"fecha": "2026-10-15",
+	"hora": "10:30:00",
+	"lugar": "Auditorio A",
+	"tipo": "Seminario",
+	"estado": "Programado"
+}
+
+### Actualizar un evento
+PUT {{baseUrl}}/api/eventos/9
+Content-Type: application/json
+
+{
+	"nombre": "Actualizado ",
+	"descripcion": "Evento actualizado de demostracion de proyectos",
+	"fecha": "2026-10-16",
+	"hora": "11:00:00",
+	"lugar": "Auditorio Principal",
+	"tipo": "Seminario",
+	"estado": "Programado"
+}
+
+### Eliminar un evento
+DELETE {{baseUrl}}/api/eventos/1

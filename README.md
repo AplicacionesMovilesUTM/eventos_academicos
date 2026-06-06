@@ -1,6 +1,6 @@
 # Nombre del Proyecto
 
-Desarrollo completo de la actividad #5 de la materia Aplicaciones Moviles, Proyecto: Eventos academicos.
+Desarrollo completo de la actividad #7 de la materia Aplicaciones Moviles, Proyecto: Eventos academicos.
 
 ## Tecnologías Utilizadas
 
@@ -54,10 +54,32 @@ npm run start
 ### Rutas de prueba
 
 ```http
-Get http://localhost:3000
-Get http://localhost:3000/api/eventos
+GET  http://localhost:3000
+
+### Listar todos los eventos
+GET  http://localhost:3000/api/eventos
+
+### Obtener un evento por id
+GET  http://localhost:3000/api/eventos/2
+
+### Crear un evento
+POST  http://localhost:3000/api/eventos
+
+
+### Actualizar un evento
+PUT  http://localhost:3000/api/eventos/3
+
+### Eliminar un evento
+DELETE  http://localhost:3000/api/eventos/1
 
 ```
+
+### Documentación Swagger
+
+La documentación interactiva está disponible en:
+
+- http://localhost:3000/api-docs
+- http://localhost:3000/api-docs.json
 
 ## Variables de Entorno
 
