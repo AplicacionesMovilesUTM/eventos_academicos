@@ -1,0 +1,7 @@
+
+### este es para consultar todos los resgistros de la tabla eventos
+Get http://localhost:3000/api/eventos 
+
+### consulta si el servidor esta levantado 
+
+Get http://localhost:3000
